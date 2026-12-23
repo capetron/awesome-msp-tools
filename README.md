@@ -159,6 +159,7 @@ This list is organized by category with honest descriptions, pricing tiers, and 
 | [Nagios](https://www.nagios.org/) | Open-Source | Veteran monitoring platform, extensive plugins |
 | [Uptime Kuma](https://github.com/louislam/uptime-kuma) | Open-Source | Modern uptime monitoring with notifications |
 | [Grafana + Prometheus](https://grafana.com/) | Open-Source | Metrics visualization and alerting |
+| [probectl](https://github.com/ctlplne/probectl) | Commercial MSP edition | Monitoring customer networks with site checks and device telemetry |
 
 ## Automation and Scripting
 
@@ -181,6 +182,7 @@ This list is organized by category with honest descriptions, pricing tiers, and 
 | [CyberArk](https://www.cyberark.com/) | Enterprise privileged access management |
 | [Authentik](https://goauthentik.io/) | Open-source identity provider (SSO, MFA) |
 | [Keycloak](https://www.keycloak.org/) | Open-source IAM by Red Hat |
+| [trstctl](https://github.com/ctlplne/trstctl) | Certificate and workload identity management across customer tenants (commercial Provider edition) |
 
 ## Communication and Collaboration
 
